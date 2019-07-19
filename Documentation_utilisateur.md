@@ -5,7 +5,7 @@ Dans la liste de sujet qui suit, chaque aspect de l'utilisation de l'outil est d
 
 [La connexion à l'outil](connexion_utilisateur)
 
-[La saisie d'une donnée de Renewal](Saisie_renewal)
+[La saisie d'une donnée](Saisie_utilisateur)
 
 [La consultation des statistiques](Statistiques_utilisateur)
 
